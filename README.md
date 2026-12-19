@@ -72,3 +72,30 @@ spec:
       end: 32 20 * * *
       desiredReplicas: "5"
 ```
+
+---
+
+## Informações sobre o evento
+
+Título da apresentação: **Kubernetes: o que é, por que é tão importante e como funciona na prática?**
+
+Evento: **MVPConf Regional Jundiaí - Edição 2026**
+
+Data: **22/08/2026 (sábado)**
+
+Tecnologias e tópicos abordados: **Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...**
+
+Número de participantes: **?? pessoas**
+
+O evento no LinkedIn: **https://www.linkedin.com/pulse/tech-week-26-unianchieta-quando-universidade-e-mercado-elton-bordim-vkehf/**
+
+Local: **UniAnchieta - Prédio Administrativo - Avenida Dr. Adoniro Ladeira, 94 - Vila Nova Jundiainópolis - Jundiaí-SP - CEP: 13210-795**
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
+
+Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, à **UniAnchieta** e demais organizadores por todo o apoio para que participássemos como palestrantes desta edição do **MVPConf Regional Jundiaí**.
+
+---
+
