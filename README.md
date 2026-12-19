@@ -79,11 +79,11 @@ spec:
 
 Título da apresentação: **Kubernetes: o que é, por que é tão importante e como funciona na prática?**
 
-Evento: **MVPConf Regional Jundiaí - Edição 2026**
+Evento: **Tech Week ’26 UniAnchieta**
 
-Data: **22/08/2026 (sábado)**
+Data: **21/10/2026 (quarta-feira)**
 
-Tecnologias e tópicos abordados: **Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...**
+Tecnologias e tópicos abordados: **????????????? Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...**
 
 Número de participantes: **?? pessoas**
 
@@ -95,7 +95,7 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
 Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
-Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, à **UniAnchieta** e demais organizadores por todo o apoio para que participássemos como palestrantes desta edição do **MVPConf Regional Jundiaí**.
+Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, à **UniAnchieta** e demais organizadores por todo o apoio para que participássemos como palestrantes desta edição do **Tech Week**.
 
 ---
 
