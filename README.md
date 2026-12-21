@@ -85,7 +85,7 @@ Data: **21/10/2026 (quarta-feira)**
 
 Tecnologias e tópicos abordados: **????????????? Monitoramento, Observabilidade, Microsoft Azure, Application Insights, OpenTelemetry, Azure Monitor, Log Analytics, Grafana, Prometheus, k6, Docker, Containers, Kubernetes...**
 
-Número de participantes: **?? pessoas**
+Número de participantes: **200 pessoas (estimativa)**
 
 O evento no LinkedIn: **https://www.linkedin.com/pulse/tech-week-26-unianchieta-quando-universidade-e-mercado-elton-bordim-vkehf/**
 
