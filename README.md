@@ -83,13 +83,7 @@ Evento: **Tech Week ’26 UniAnchieta**
 
 Data: **21/10/2026 (quarta-feira)**
 
-Tecnologias e tópicos abordados: **????????????? ...**
-
-
-Kubernetes, Microsoft Azure, Containers, Docker, Docker Hub, Azure Kubernetes Service, Azure Container Apps, Cloud Native, Monolitos, Microservices, Mensageria, Escalabilidade, Cloud Computing, Helm, KEDA, kind, k9s, kubectx, Grafana, Prometheus, OpenTelemetry, Monitoramento, Observabilidade, Azure Monitor, Log Analytics...
-
-
-
+Tecnologias e tópicos abordados: **Kubernetes, Microsoft Azure, Containers, Docker, Docker Hub, Azure Kubernetes Service, Azure Container Apps, Azure App Service, Azure Container Registry, Azure Container Instances, Cloud Native, Monolitos, Microservices, Mensageria, Escalabilidade, Cloud Computing, Helm, KEDA, kind, k9s, kubectx, Grafana, Prometheus, OpenTelemetry, Monitoramento, Observabilidade, Azure Monitor, Log Analytics, GitHub Actions, Azure DevOps, WSL, Docker Desktop, Microsoft Artifact Registry, Podman...**
 
 Número de participantes: **200 pessoas (estimativa)**
 
