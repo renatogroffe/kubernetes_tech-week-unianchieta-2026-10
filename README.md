@@ -116,3 +116,5 @@ Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, à **UniAnch
 ![Encerramento](img/kubernetes-tech-week-20.jpeg)
 
 ![Agenda](img/agenda-tech-week.png)
+
+![LinkedIn](img/linkedin-01.png)
