@@ -99,13 +99,19 @@ Deixo aqui meus agradecimentos ao **Elton Bordim (Microsoft MVP)**, à **UniAnch
 
 ---
 
-![Renato e Milton palestrando 1](img/agenda-tech-week.png)
+![Renato e Milton palestrando 1](img/kubernetes-tech-week-09.jpeg)
 
-9
+![Renato e Milton palestrando 2](img/kubernetes-tech-week-11.jpeg)
 
-11
+![Renato e Milton palestrando 3](img/kubernetes-tech-week-18.jpeg)
 
-18
+![Renato e Milton palestrando 4](img/kubernetes-tech-week-12.jpeg)
+
+![Renato e Milton palestrando 5](img/kubernetes-tech-week-10.jpeg)
+
+![Renato e Milton palestrando 6](img/kubernetes-tech-week-06.jpeg)
+
+![Renato e Milton palestrando 7](img/kubernetes-tech-week-29.jpeg)
 
 ![Encerramento](img/kubernetes-tech-week-20.jpeg)
 
